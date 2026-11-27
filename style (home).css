@@ -1,0 +1,520 @@
+:root {
+  /* Warna */
+  --bg-page: #245b8f;
+  --bg-footer: #173b5e;
+  --bg-button: #27425d;
+  --bg-hero-image: #d9d9d9;
+  --bg-box-blue: #eaf2f8;
+  --bg-card-blue: #eaf2f8;
+  --bg-card-green: #ddf2ea;
+  --bg-card-yellow: #fff0d6;
+  --bg-card-pink: #f5e3ee;
+  --bg-sdg-section: #eaf7ec;
+  --bg-sdg-3-card: #e8f3e5;
+  --color-heading-blue: #245b8f;
+  --color-text: #243447;
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* Warna resmi logo SDG (cadangan jika gambar belum dimuat) */
+  --sdg-3: #4c9f38;
+  --sdg-9: #fd6925;
+
+  /* Font */
+  --font-poppins: "Poppins", sans-serif;
+  --font-inter: "Inter", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  font-family: var(--font-poppins);
+  color: var(--color-black);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1, h2, h3, p, ul {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ---------- Aksesibilitas ---------- */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 100;
+  padding: 10px 16px;
+  background: var(--color-white);
+  color: var(--color-black);
+  font-weight: 500;
+  border-radius: 8px;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+a:focus-visible {
+  outline: 3px solid #ffbf47;
+  outline-offset: 3px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 84px;
+  padding: 0 71px 0 27px;
+  background-color: var(--color-white);
+  border-radius: 8px;
+}
+
+.navbar__logo {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: normal;
+  color: var(--color-black);
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.navbar__menu {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.navbar__menu a {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--color-black);
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.navbar__menu a:hover,
+.navbar__menu a[aria-current="page"] {
+  border-bottom-color: var(--color-black);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 54px 71px 97px 46px;
+}
+
+.hero__text {
+  width: 533px;
+  flex-shrink: 0;
+}
+
+.hero__title {
+  font-size: 36px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--color-white);
+}
+
+.hero__desc {
+  width: 479px;
+  max-width: 100%;
+  margin-top: 18px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--color-white);
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+  height: 48px;
+  margin-top: 38px;
+  background-color: var(--bg-button);
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-white);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #1a3047;
+  transform: translateY(-2px);
+}
+
+.hero__image {
+  width: 650px;
+  height: 366px;
+  flex-shrink: 0;
+  background-color: var(--bg-hero-image);
+  overflow: hidden;
+}
+
+.hero__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Kotak informasi (Apa itu / Mengapa) ---------- */
+.info-box {
+  margin: 0 37px 0 46px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.info-box__title {
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--color-black);
+}
+
+.info-box__text {
+  width: 970px;
+  max-width: 100%;
+  margin: 0 auto;
+  font-family: var(--font-inter);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+.info-box--blue {
+  min-height: 117px;
+  padding: 0 24px 22px;
+  background-color: var(--bg-box-blue);
+}
+
+.info-box--blue .info-box__text {
+  margin-top: 9px;
+}
+
+.info-box--white {
+  min-height: 124px;
+  margin-top: 22px;
+  padding: 12px 24px 14px;
+  background-color: var(--color-white);
+}
+
+.info-box--white .info-box__text {
+  margin-top: 12px;
+}
+
+/* ---------- Kartu 2 x 2 ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 30px;
+  row-gap: 50px;
+  margin: 74px 90px 77px 118px;
+}
+
+.card {
+  min-height: 173px;
+  padding: 12px 24px 24px;
+  border-radius: 12px;
+}
+
+.card--blue   { background-color: var(--bg-card-blue); }
+.card--green  { background-color: var(--bg-card-green); }
+.card--yellow { background-color: var(--bg-card-yellow); }
+.card--pink   { background-color: var(--bg-card-pink); }
+
+.card__title {
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 38px;
+  text-align: center;
+  color: var(--color-heading-blue);
+}
+
+.card__text {
+  margin-top: 14px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 30px;
+  color: var(--color-text);
+}
+
+/* ---------- SDG ---------- */
+.sdg {
+  padding: 22px 0 56px;
+  background-color: var(--bg-sdg-section);
+}
+
+.sdg__title {
+  padding-left: 100px;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 45px;
+  color: var(--color-black);
+}
+
+.sdg__list {
+  display: grid;
+  grid-template-columns: 608px 623px;
+  column-gap: 64px;
+  margin-top: 57px;
+  padding-left: 48px;
+}
+
+.sdg-card {
+  position: relative;
+}
+
+.sdg-card__logo {
+  position: absolute;
+}
+
+.sdg-card__title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 30px;
+  color: var(--color-heading-blue);
+}
+
+.sdg-card__text {
+  margin-top: 11px;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 26px;
+  color: var(--color-text);
+}
+
+/* SDG 3 */
+.sdg-card--3 {
+  height: 180px;
+  padding: 11px 20px 0 201px;
+  background-color: var(--bg-sdg-3-card);
+}
+
+.sdg-card--3 .sdg-card__logo {
+  top: 23px;
+  left: 40px;
+  width: 130px;
+  height: 130px;
+  background-color: var(--sdg-3);
+}
+
+.sdg-card--3 .sdg-card__body {
+  width: 387px;
+}
+
+.sdg-card--3 .sdg-card__title {
+  white-space: nowrap;
+}
+
+/* SDG 9 */
+.sdg-card--9 {
+  height: 178px;
+  padding: 18px 0 0 213px;
+}
+
+.sdg-card--9 .sdg-card__logo {
+  top: 22px;
+  left: 44px;
+  width: 132px;
+  height: 132px;
+  background-color: var(--sdg-9);
+}
+
+.sdg-card--9 .sdg-card__body {
+  width: 387px;
+}
+
+.sdg-card--9 .sdg-card__title {
+  width: 355px;
+  max-width: 100%;
+}
+
+.sdg-card--9 .sdg-card__text {
+  margin-top: 12px;
+}
+
+/* ---------- Footer ---------- */
+.footer__top {
+  padding-top: 34px;
+  text-align: center;
+  color: var(--color-white);
+}
+
+.footer__brand {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 33px;
+}
+
+.footer__tagline {
+  margin: 2px 24px 38px;
+  font-family: var(--font-inter);
+  font-size: 22px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 27px;
+}
+
+.footer__bottom {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  height: 150px;
+  padding-top: 46px;
+  background-color: var(--bg-footer);
+  border-radius: 12px;
+}
+
+.footer__copy {
+  font-family: var(--font-inter);
+  font-size: 22px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 27px;
+  color: var(--color-white);
+}
+
+/* ==========================================================
+   Responsive (tambahan agar tetap rapi di layar lebih kecil)
+   ========================================================== */
+
+@media (max-width: 1200px) {
+  .hero {
+    flex-direction: column;
+    padding: 40px 32px 64px;
+  }
+
+  .hero__text {
+    width: 100%;
+  }
+
+  .hero__image {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    aspect-ratio: 650 / 366;
+  }
+
+  .info-box {
+    margin: 0 32px;
+  }
+
+  .cards {
+    margin: 64px 32px;
+  }
+
+  .sdg__title {
+    padding: 0 32px;
+  }
+
+  .sdg__list {
+    grid-template-columns: 1fr;
+    row-gap: 24px;
+    padding: 0 32px;
+  }
+
+  .sdg-card--3 .sdg-card__body,
+  .sdg-card--9 .sdg-card__body {
+    width: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .navbar {
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    height: auto;
+    padding: 16px;
+  }
+
+  .navbar__logo {
+    font-size: 24px;
+  }
+
+  .navbar__menu {
+    gap: 28px;
+  }
+
+  .hero__title {
+    font-size: 28px;
+  }
+
+  .info-box__title {
+    font-size: 24px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    row-gap: 24px;
+  }
+
+  .card__title {
+    font-size: 22px;
+  }
+
+  .card__text {
+    font-size: 17px;
+    line-height: 26px;
+  }
+
+  .sdg__title {
+    font-size: 24px;
+    line-height: 1.4;
+  }
+
+  .sdg-card--3,
+  .sdg-card--9 {
+    height: auto;
+    min-height: 180px;
+    padding: 164px 20px 24px;
+  }
+
+  .sdg-card--3 .sdg-card__logo,
+  .sdg-card--9 .sdg-card__logo {
+    top: 20px;
+    left: 20px;
+  }
+
+  .sdg-card--3 .sdg-card__title {
+    white-space: normal;
+  }
+
+  .footer__brand,
+  .footer__tagline,
+  .footer__copy {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+}
