@@ -1,0 +1,319 @@
+/* ---------- Tokens ---------- */
+:root {
+  --blue-900: #0c417d;
+  --blue-600: #0c84da;
+  --blue-brand: #245b8f;
+  --card-border: #dce3e9;
+  --intro-bg: #eaf2f8;
+  --step-bg: #d9d9d9;
+  --accent: #6750a4; /* M3 primary, used for checkboxes */
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: #000;
+  background: linear-gradient(
+    180deg,
+    #17538c 0%,
+    #3971a3 11%,
+    #7aabcf 27%,
+    #9bc8e5 53%,
+    #a5d1ec 75%,
+    #3a2d80 100%
+  );
+}
+
+.container {
+  width: min(1242px, 100% - 48px);
+  margin-inline: auto;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 84px;
+  padding: 0 36px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 2px rgba(0, 0, 0, 0.4);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 32px;
+  color: #000;
+  text-decoration: none;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.navbar ul {
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navbar nav a {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 20px;
+  color: #000;
+  text-decoration: none;
+}
+
+.navbar nav a:hover { text-decoration: underline; }
+.navbar nav a.active { color: var(--blue-brand); }
+
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--blue-900);
+  outline-offset: 3px;
+}
+
+/* ---------- Intro card ---------- */
+.intro {
+  margin-top: 68px;
+  padding: 30px 48px 40px;
+  background: var(--intro-bg);
+  border-radius: 16px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
+}
+
+.intro h1 {
+  margin: 0 0 16px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 40px;
+  color: var(--blue-brand);
+}
+
+.intro p {
+  margin: 0 0 20px;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.explore {
+  font-weight: 700;
+  font-size: 20px;
+  color: #000;
+  text-decoration: none;
+}
+
+.explore:hover { text-decoration: underline; }
+
+/* ---------- How to use ---------- */
+.how { margin-top: 100px; }
+
+.how h2 {
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 48px;
+  color: #fff;
+}
+
+.how-sub {
+  max-width: 847px;
+  margin: 24px auto 0;
+  text-align: center;
+  font-style: italic;
+  font-size: 25px;
+  color: #fff;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 69px;
+  margin: 100px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+  min-height: 122px;
+  padding: 19px 17px;
+  background: var(--step-bg);
+  border-radius: 12px;
+  box-shadow: 0 15px 6.3px -2px rgba(15, 11, 60, 0.11);
+}
+
+.num {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 85px;
+  height: 85px;
+  border-radius: 35px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 40px;
+  color: #fff;
+}
+
+.num-dark { background: var(--blue-900); }
+.num-light { background: var(--blue-600); }
+
+.step h3 {
+  margin: 0 0 4px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 24px;
+  text-decoration: underline;
+}
+
+.step p {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* ---------- Checklist cards ---------- */
+.checklist {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 65px 65px;
+  margin-top: 139px;
+}
+
+.card {
+  min-height: 378px;
+  padding: 37px 33px 28px;
+  background: #fff;
+  border: 4px solid var(--card-border);
+  border-radius: 16px;
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 22px;
+}
+
+.hint {
+  margin: 0 0 16px;
+  font-family: var(--font-heading);
+  font-weight: 300;
+  font-size: 14px;
+}
+
+.card ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card li { margin: 0; }
+
+.card label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.card input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0 8px 0 4px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  margin-top: 0;
+  padding: 250px 0 40px;
+  color: #fff;
+  /* Ganti dengan foto bokeh dari Figma bila sudah diexport:
+     background: url("assets/sunlight.png") center / cover; */
+  background:
+    radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.25), transparent 40%),
+    radial-gradient(circle at 75% 60%, rgba(174, 217, 242, 0.25), transparent 45%);
+}
+
+.footer h2 {
+  max-width: 679px;
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 75px;
+  text-shadow: 0 9px 0 rgba(0, 0, 0, 0.39);
+}
+
+.footer-text {
+  max-width: 832px;
+  margin: 24px 0 0 7px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.208;
+  letter-spacing: 4.56px;
+  text-align: justify;
+  text-shadow: 0 2px 4.6px #000;
+}
+
+.copyright {
+  margin: 160px 0 0;
+  text-align: center;
+  font-weight: 700;
+  font-style: italic;
+  font-size: 22px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1100px) {
+  .steps { grid-template-columns: 1fr; gap: 24px; }
+  .checklist { grid-template-columns: 1fr; gap: 32px; }
+}
+
+@media (max-width: 700px) {
+  .navbar { padding: 0 16px; height: auto; min-height: 72px; flex-wrap: wrap; padding-block: 12px; }
+  .brand { font-size: 22px; }
+  .navbar ul { gap: 20px; }
+  .navbar nav a { font-size: 16px; }
+  .intro { padding: 24px 20px; margin-top: 32px; }
+  .intro h1 { font-size: 28px; }
+  .intro p, .explore { font-size: 16px; }
+  .how { margin-top: 56px; }
+  .how h2 { font-size: 32px; }
+  .how-sub { font-size: 18px; }
+  .steps { margin-top: 40px; }
+  .checklist { margin-top: 56px; }
+  .card { padding: 24px 20px; }
+  .footer { padding-top: 120px; }
+  .footer h2 { font-size: 40px; line-height: 48px; }
+  .footer-text { font-size: 16px; letter-spacing: 1.5px; margin-left: 0; }
+  .copyright { margin-top: 80px; font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
