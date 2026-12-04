@@ -53,27 +53,45 @@ img { display: block; max-width: none; }
 .canvas > * { position: absolute; }
 
 
-.navbar { height: 80px; }
-
-.logo {
-  left: 40px; top: 23px;
-  font-family: var(--font-poppins);
-  font-weight: 700;
-  font-size: 22px;
-  color: var(--blue-primary);
-  white-space: nowrap;
-}
-
-.navbar nav { left: 0; top: 0; width: 100%; height: 80px; }
-
+/* ---------- Navbar (SAMA DENGAN HOME) ---------- */
 .navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   height: 84px;
   padding: 0 71px 0 27px;
-  background-color: var(--color-white);
+  background-color: var(--white);
   border-radius: 8px;
+}
+
+.navbar__logo {
+  font-family: var(--font-poppins);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: normal;
+  color: var(--black);
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.navbar__menu {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  list-style: none;
+}
+
+.navbar__menu a {
+  font-family: var(--font-poppins);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--black);
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.navbar__menu a:hover,
+.navbar__menu a[aria-current="page"] {
+  border-bottom-color: var(--black);
 }
 
 
