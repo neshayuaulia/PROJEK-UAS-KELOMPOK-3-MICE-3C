@@ -16,10 +16,6 @@
   --color-white: #ffffff;
   --color-black: #000000;
 
-  /* Warna resmi logo SDG (cadangan jika gambar belum dimuat) */
-  --sdg-3: #4c9f38;
-  --sdg-9: #fd6925;
-
   /* Font */
   --font-poppins: "Poppins", sans-serif;
   --font-inter: "Inter", sans-serif;
@@ -61,7 +57,7 @@ a {
   color: inherit;
 }
 
-/* ---------- Aksesibilitas ---------- */
+/* Aksesibilitas */
 .skip-link {
   position: absolute;
   top: -100px;
@@ -83,7 +79,7 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
-/* ---------- Navbar ---------- */
+/* Navbar */
 .navbar {
   display: flex;
   align-items: center;
@@ -121,7 +117,7 @@ a:focus-visible {
   border-bottom-color: var(--color-black);
 }
 
-/* ---------- Hero ---------- */
+/* Hero */
 .hero {
   display: flex;
   align-items: flex-start;
@@ -187,7 +183,7 @@ a:focus-visible {
   object-fit: cover;
 }
 
-/* ---------- Kotak informasi (Apa itu / Mengapa) ---------- */
+*/ Kotak informasi */
 .info-box {
   margin: 0 37px 0 46px;
   border-radius: 8px;
@@ -233,7 +229,7 @@ a:focus-visible {
   margin-top: 12px;
 }
 
-/* ---------- Kartu 2 x 2 ---------- */
+/* Cards 2 x 2 */
 .cards {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -269,7 +265,7 @@ a:focus-visible {
   color: var(--color-text);
 }
 
-/* ---------- SDG ---------- */
+/* SDG */
 .sdg {
   padding: 22px 0 56px;
   background-color: var(--bg-sdg-section);
@@ -364,7 +360,7 @@ a:focus-visible {
   margin-top: 12px;
 }
 
-/* ---------- Footer ---------- */
+/* Footer */
 .footer__top {
   padding-top: 34px;
   text-align: center;
@@ -405,9 +401,6 @@ a:focus-visible {
   color: var(--color-white);
 }
 
-/* ==========================================================
-   Responsive (tambahan agar tetap rapi di layar lebih kecil)
-   ========================================================== */
 
 @media (max-width: 1200px) {
   .hero {
