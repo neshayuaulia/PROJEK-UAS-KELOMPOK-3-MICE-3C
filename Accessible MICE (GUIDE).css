@@ -66,19 +66,15 @@ img { display: block; max-width: none; }
 
 .navbar nav { left: 0; top: 0; width: 100%; height: 80px; }
 
-.nav-link {
-  position: absolute;
-  top: 29px;
-  font-family: var(--font-inter);
-  font-weight: 700;
-  font-size: 20px;
-  color: var(--gray-nav);
-  white-space: nowrap;
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 84px;
+  padding: 0 71px 0 27px;
+  background-color: var(--color-white);
+  border-radius: 8px;
 }
-.nav-link.is-active { color: var(--blue-primary); }
-.nav-home      { left: 926px; }
-.nav-guide     { left: 1072px; }
-.nav-checklist { left: 1200px; }
 
 
 .hero { height: 380px; }
