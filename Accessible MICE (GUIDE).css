@@ -41,6 +41,7 @@ body {
 }
 
 body {
+  min-width: 1440px;
   background: var(--white);
   font-family: var(--font-inter);
   line-height: normal;
@@ -73,7 +74,9 @@ img {
    ========================================================== */
 
 .band {
+  display: block;
   width: 100%;
+  max-width: 100%;
 }
 
 .band--white {
