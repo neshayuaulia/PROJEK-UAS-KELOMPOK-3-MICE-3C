@@ -1,0 +1,578 @@
+
+/* ==========================================================
+   1. ROOT VARIABLES
+   ========================================================== */
+
+:root {
+  /* Warna */
+  --blue-primary: #245b8f;
+  --blue-light: #3979a9;
+  --blue-bg: #eaf2f8;
+  --navy: #243447;
+  --navy-btn: #213b59;
+  --navy-title: #00096d;
+  --gray-nav: #526273;
+  --border-card: #dce3e9;
+  --cream: #fffcfc;
+  --white: #ffffff;
+  --black: #000000;
+
+  /* Font */
+  --font-poppins: "Poppins", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  --font-istok: "Istok Web", sans-serif;
+}
+
+
+/* ==========================================================
+   2. GLOBAL SETTINGS
+   ========================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--white);
+  font-family: var(--font-inter);
+  line-height: normal;
+}
+
+h1,
+h2,
+p,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+ol {
+  list-style: decimal;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: none;
+}
+
+
+/* ==========================================================
+   3. SECTION BACKGROUNDS
+   ========================================================== */
+
+.band {
+  width: 100%;
+}
+
+.band--white {
+  background: var(--white);
+}
+
+.band--blue {
+  background: var(--blue-bg);
+}
+
+.band--cream {
+  background: var(--cream);
+}
+
+
+/* ==========================================================
+   4. CANVAS
+   ========================================================== */
+
+.canvas {
+  position: relative;
+  width: 1440px;
+  margin: 0 auto;
+}
+
+.canvas > * {
+  position: absolute;
+}
+
+
+/* ==========================================================
+   5. NAVBAR
+   Sama dengan navbar halaman Home
+   ========================================================== */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 84px;
+  padding: 0 71px 0 27px;
+  background-color: var(--white);
+  border-radius: 8px;
+}
+
+.navbar__logo {
+  font-family: var(--font-poppins);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: normal;
+  color: var(--black);
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.navbar nav {
+  position: static;
+  width: auto;
+  height: auto;
+}
+
+.navbar__menu {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar__menu a {
+  font-family: var(--font-poppins);
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--black);
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.navbar__menu a:hover,
+.navbar__menu a[aria-current="page"] {
+  border-bottom-color: var(--black);
+}
+
+
+/* ==========================================================
+   6. HERO SECTION
+   ========================================================== */
+
+.hero {
+  height: 380px;
+}
+
+.hero-title {
+  left: 59px;
+  top: 30px;
+  font-family: var(--font-poppins);
+  font-weight: 700;
+  font-size: 44px;
+  color: var(--blue-primary);
+  white-space: nowrap;
+}
+
+.hero-subtitle {
+  left: 59px;
+  top: 103px;
+  font-family: var(--font-poppins);
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--navy);
+  white-space: nowrap;
+}
+
+.hero-desc {
+  left: 59px;
+  top: 162px;
+  width: 661px;
+  font-family: var(--font-inter);
+  font-weight: 400;
+  font-size: 22px;
+  color: var(--black);
+  word-break: break-word;
+}
+
+.btn-primary {
+  left: 59px;
+  top: 285px;
+  width: 200px;
+  height: 48px;
+  padding: 13px 0 0 15px;
+  background: var(--blue-primary);
+  border-radius: 8px;
+  font-family: var(--font-inter);
+  font-weight: 600;
+  font-size: 18px;
+  color: var(--white);
+  white-space: nowrap;
+}
+
+.hero-img {
+  left: 849px;
+  top: 30px;
+  width: 480px;
+  height: 320px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+
+/* ==========================================================
+   7. BENEFITS SECTION
+   ========================================================== */
+
+.benefits {
+  height: 212px;
+}
+
+.benefits-title {
+  left: 0;
+  top: 19px;
+  width: 100%;
+  text-align: center;
+  font-family: var(--font-poppins);
+  font-weight: 700;
+  font-size: 44px;
+  color: var(--blue-primary);
+  white-space: nowrap;
+}
+
+.benefits-desc {
+  left: 0;
+  top: 90px;
+  width: 100%;
+  text-align: center;
+  font-family: var(--font-istok);
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--black);
+  white-space: nowrap;
+}
+
+
+/* ==========================================================
+   8. FOUR PILLARS SECTION
+   ========================================================== */
+
+.pillars {
+  height: 1406px;
+}
+
+.pillars-title {
+  left: 0;
+  top: 27px;
+  width: 100%;
+  text-align: center;
+  font-family: var(--font-poppins);
+  font-weight: 700;
+  font-size: 40px;
+  color: var(--blue-primary);
+  white-space: nowrap;
+}
+
+.pillars-subtitle {
+  left: 0;
+  top: 92px;
+  width: 100%;
+  text-align: center;
+  font-family: var(--font-poppins);
+  font-weight: 500;
+  font-size: 24px;
+  color: var(--black);
+  white-space: nowrap;
+}
+
+
+/* ==========================================================
+   9. PILLAR CARDS
+   ========================================================== */
+
+.card {
+  width: 588px;
+  height: 534px;
+  background: var(--white);
+  outline: 1px solid var(--border-card);
+  outline-offset: -1px;
+  border-radius: 12px;
+}
+
+.card--1 {
+  left: 65px;
+  top: 210px;
+}
+
+.card--2 {
+  left: 761px;
+  top: 210px;
+}
+
+.card--3 {
+  left: 65px;
+  top: 836px;
+}
+
+.card--4 {
+  left: 761px;
+  top: 836px;
+}
+
+
+/* Gambar kartu */
+
+.card-img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 588px;
+  height: 275px;
+  border: 1px solid var(--border-card);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card-img img {
+  position: absolute;
+}
+
+.card-img--cover {
+  top: -1px;
+}
+
+.card-img--cover img {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* Judul kartu */
+
+.card-title {
+  position: absolute;
+  transform: translateX(-50%);
+  display: block;
+  list-style: decimal;
+  text-align: center;
+  white-space: nowrap;
+  font-family: var(--font-poppins);
+  font-weight: 700;
+  font-size: 32px;
+  color: var(--blue-light);
+}
+
+.card-title li {
+  margin-left: 48px;
+}
+
+
+/* Deskripsi kartu */
+
+.card-desc {
+  position: absolute;
+  width: 515px;
+  font-family: var(--font-poppins);
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--black);
+  word-break: break-word;
+}
+
+
+/* Tags kartu */
+
+.card-tags {
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  text-align: center;
+  font-family: var(--font-poppins);
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--blue-primary);
+}
+
+
+/* ==========================================================
+   10. TIPS SECTION
+   ========================================================== */
+
+.tips {
+  height: 311px;
+}
+
+.tips-title,
+.cta-title {
+  width: 722px;
+  height: 62px;
+  left: 359px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--font-inter);
+  font-weight: 900;
+  font-size: 40px;
+  white-space: nowrap;
+}
+
+.tips-title {
+  top: 0;
+  color: var(--navy-title);
+}
+
+
+/* Kotak tips */
+
+.tip-box {
+  top: 110px;
+  width: 299px;
+  height: 181px;
+  background: var(--white);
+  border: 5px solid var(--navy);
+  border-radius: 20px;
+  box-shadow: inset 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+
+/* Ikon tips */
+
+.tip-icon {
+  overflow: hidden;
+}
+
+.tip-icon img {
+  position: absolute;
+}
+
+
+/* Judul tips */
+
+.tip-name {
+  top: 206.5px;
+  height: 9px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--font-poppins);
+  font-weight: 800;
+  font-size: 20px;
+  color: var(--black);
+}
+
+
+/* Deskripsi tips */
+
+.tip-text {
+  width: 209px;
+  height: 53px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--font-poppins);
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--black);
+}
+
+
+/* Subtitle tips */
+
+.tips-subtitle,
+.cta-subtitle {
+  width: 1156px;
+  left: 142px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--font-poppins);
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--black);
+}
+
+.tips-subtitle {
+  top: 61px;
+  height: 29px;
+}
+
+
+/* ==========================================================
+   11. CTA SECTION
+   ========================================================== */
+
+.cta {
+  height: 264px;
+}
+
+.cta-title {
+  top: 21px;
+  color: var(--black);
+}
+
+.cta-subtitle {
+  top: 89px;
+  height: 59px;
+}
+
+
+/* Tombol CTA */
+
+.btn-cta {
+  left: 480px;
+  top: 169px;
+  width: 480px;
+  height: 55px;
+  background: var(--navy-btn);
+  border-radius: 10px;
+}
+
+
+/* Teks tombol CTA */
+
+.btn-cta-text {
+  position: absolute;
+  left: 217px;
+  top: 26.5px;
+  width: 390px;
+  height: 25px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  white-space: nowrap;
+  font-family: var(--font-poppins);
+  font-weight: 800;
+  font-size: 24px;
+  color: var(--white);
+}
+
+
+/* Panah tombol CTA */
+
+.btn-cta-arrow {
+  position: absolute;
+  left: 430.97px;
+  top: 29.25px;
+  width: 21.058px;
+  height: 0;
+}
+
+.btn-cta-arrow img {
+  position: absolute;
+  left: 0;
+  top: -7.36px;
+  width: 104.75%;
+  height: 14.72px;
+}
