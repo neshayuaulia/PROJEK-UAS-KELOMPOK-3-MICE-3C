@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panduan Penggunaan Website - Accessible MICE</title>
+
+  <!-- Font yang dipakai: Poppins dan Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,700;1,400;1,700&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <!-- File CSS halaman ini. -->
+  <link rel="stylesheet" href="panduan.css">
+</head>
+<body>
+
+  <!-- Tautan ini membantu pengguna keyboard buat langsung loncat ke isi halaman inti -->
+  <a class="skip-link" href="#isi-halaman">Lewati ke isi halaman</a>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="navbar__inner">
+      <!-- Tautan logo. Nanti arahkan ke halaman Home. -->
+      <a href="#" class="navbar__brand">ACCESSIBLE MICE</a>
+
+      <nav class="navbar__menu" aria-label="Menu utama">
+        <!-- Tautan menu Home. -->
+        <a href="#" class="navbar__link">Home</a>
+        <!-- Tautan menu Guide. -->
+        <a href="#" class="navbar__link">Guide</a>
+        <!-- Tautan menu Checklist. -->
+        <a href="#" class="navbar__link">Checklist</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page" id="isi-halaman">
+
+    <!-- PEMBUKA -->
+    <section class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">Panduan Penggunaan Website</h1>
+        <p class="hero__lead">Bingung mulai dari mana? Tenang, halaman ini akan menemani Anda mengenal Accessible MICE langkah demi langkah.</p>
+        <p class="hero__text">Di sini Anda bisa belajar cara berpindah antar halaman, membaca Guide, dan mengisi Checklist untuk menilai kesiapan aksesibilitas venue event Anda.</p>
+
+        <div class="hero__actions">
+          <a href="#daftar-isi" class="btn btn--primary">Mulai Membaca</a>
+          <!-- Tautan kembali ke halaman Home. -->
+          <a href="#" class="btn btn--outline">Kembali ke Home</a>
+        </div>
+      </div>
+
+      <!-- Foto 1: tangkapan layar atau gambar halaman Home. -->
+      <div class="photo-slot hero__photo">
+        <span class="photo-slot__label">Foto 1<br>Tangkapan layar halaman Home</span>
+      </div>
+    </section>
+
+    <!-- DAFTAR ISI -->
+    <section class="panel" id="daftar-isi" aria-labelledby="judul-daftar-isi">
+      <h2 class="panel__title" id="judul-daftar-isi">Isi Panduan</h2>
+      <p class="panel__intro">Pilih bagian yang ingin Anda baca, atau baca berurutan dari atas ke bawah.</p>
+
+      <ol class="toc">
+        <li><a class="toc__item" href="#mengenal"><span class="toc__number">1</span><span class="toc__label">Mengenal Website Ini</span></a></li>
+        <li><a class="toc__item" href="#langkah-awal"><span class="toc__number">2</span><span class="toc__label">Langkah Awal</span></a></li>
+        <li><a class="toc__item" href="#menu"><span class="toc__number">3</span><span class="toc__label">Cara Menggunakan Menu</span></a></li>
+        <li><a class="toc__item" href="#guide"><span class="toc__number">4</span><span class="toc__label">Cara Membaca Halaman Guide</span></a></li>
+        <li><a class="toc__item" href="#checklist"><span class="toc__number">5</span><span class="toc__label">Cara Mengisi Checklist</span></a></li>
+        <li><a class="toc__item" href="#tips"><span class="toc__number">6</span><span class="toc__label">Tips dan Pertanyaan Umum</span></a></li>
+      </ol>
+    </section>
+
+    <!-- 1. MENGENAL WEBSITE -->
+    <section class="panel" id="mengenal" aria-labelledby="judul-mengenal">
+      <h2 class="panel__title" id="judul-mengenal">Mengenal Website Ini</h2>
+      <p class="panel__intro">Accessible MICE adalah website yang membantu penyelenggara acara memahami aksesibilitas, supaya setiap orang dapat hadir, mengakses informasi, dan berpartisipasi secara setara. Website ini terdiri dari tiga halaman utama.</p>
+
+      <div class="feature-grid">
+        <article class="feature feature--home">
+          <h3 class="feature__title">Home</h3>
+          <p class="feature__text">Gambaran umum tentang Accessible MICE, alasan mengapa aksesibilitas penting, dan kaitannya dengan Sustainable Development Goals.</p>
+          <!-- Tautan ke halaman Home. -->
+          <a href="#" class="feature__link">Buka halaman Home</a>
+        </article>
+
+        <article class="feature feature--guide">
+          <h3 class="feature__title">Guide</h3>
+          <p class="feature__text">Penjelasan empat pilar aksesibilitas event beserta tips menyelenggarakan acara yang inklusif.</p>
+          <!-- Tautan ke halaman Guide. -->
+          <a href="#" class="feature__link">Buka halaman Guide</a>
+        </article>
+
+        <article class="feature feature--checklist">
+          <h3 class="feature__title">Checklist</h3>
+          <p class="feature__text">Daftar periksa untuk menilai seberapa siap venue Anda menyambut semua peserta.</p>
+          <!-- Tautan ke halaman Checklist. -->
+          <a href="#" class="feature__link">Buka halaman Checklist</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. LANGKAH AWAL -->
+    <section class="panel" id="langkah-awal" aria-labelledby="judul-langkah-awal">
+      <h2 class="panel__title" id="judul-langkah-awal">Langkah Awal Menggunakan Website</h2>
+      <p class="panel__intro">Ikuti tiga langkah sederhana ini supaya Anda mendapat manfaat sebaik mungkin dari website ini.</p>
+
+      <div class="step-grid">
+        <article class="step">
+          <div class="step__badge step__badge--dark" aria-hidden="true">01</div>
+          <div class="step__body">
+            <h3 class="step__title">Buka Home</h3>
+            <p class="step__text">Mulailah dari halaman Home untuk memahami apa itu Accessible MICE dan mengapa hal ini penting.</p>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step__badge step__badge--light" aria-hidden="true">02</div>
+          <div class="step__body">
+            <h3 class="step__title">Pelajari Guide</h3>
+            <p class="step__text">Baca empat pilar aksesibilitas dan tips penyelenggaraan event yang inklusif.</p>
+          </div>
+        </article>
+
+        <article class="step">
+          <div class="step__badge step__badge--dark" aria-hidden="true">03</div>
+          <div class="step__body">
+            <h3 class="step__title">Isi Checklist</h3>
+            <p class="step__text">Gunakan checklist untuk memeriksa kesiapan aksesibilitas venue Anda.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. CARA MENGGUNAKAN MENU-->
+    <section class="panel" id="menu" aria-labelledby="judul-menu">
+      <div class="split">
+        <div class="split__text">
+          <h2 class="panel__title" id="judul-menu">Cara Menggunakan Menu</h2>
+          <p class="panel__intro">Menu berada di bagian paling atas setiap halaman, jadi Anda bisa berpindah halaman kapan saja.</p>
+
+          <ol class="steps-list">
+            <li>Logo <strong>ACCESSIBLE MICE</strong> di sisi kiri membawa Anda kembali ke halaman Home.</li>
+            <li>Menu <strong>Home</strong> menampilkan halaman utama website.</li>
+            <li>Menu <strong>Guide</strong> membuka penjelasan tentang aksesibilitas event.</li>
+            <li>Menu <strong>Checklist</strong> membuka daftar periksa untuk venue.</li>
+            <li>Menu yang sedang Anda buka ditandai dengan tulisan berwarna biru.</li>
+            <li>Tombol <strong>Pelajari Panduan</strong> di halaman Home membawa Anda ke halaman panduan ini.</li>
+          </ol>
+        </div>
+
+        <!-- Foto 2: tangkapan layar menu navigasi di bagian atas halaman. -->
+        <div class="photo-slot split__photo">
+          <span class="photo-slot__label">Foto 2<br>Tangkapan layar menu navigasi</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CARA MEMBACA GUIDE -->
+    <section class="panel" id="guide" aria-labelledby="judul-guide">
+      <div class="split split--reverse">
+        <div class="split__text">
+          <h2 class="panel__title" id="judul-guide">Cara Membaca Halaman Guide</h2>
+          <p class="panel__intro">Halaman Guide disusun dari atas ke bawah. Judul bagiannya memakai bahasa Inggris, sedangkan penjelasannya dalam bahasa Indonesia.</p>
+
+          <ol class="steps-list">
+            <li>Mulai dari bagian paling atas bertajuk <strong>Accessibility Guide</strong> untuk mendapat gambaran singkat.</li>
+            <li>Lanjut ke <strong>Who Benefits from Accessible MICE</strong> untuk mengetahui siapa saja yang terbantu.</li>
+            <li>Baca empat kartu pada <strong>Four Pillars of Event Accessibility</strong>, yaitu Physical Accessibility, Information and Communication, Service and Participation, serta Safety and Comfort. Setiap kartu berisi penjelasan singkat dan contoh fasilitas.</li>
+            <li>Di bagian <strong>Tips for Organizing Inclusive Events</strong>, Anda akan menemukan empat tips praktis yang bisa langsung diterapkan.</li>
+            <li>Setelah selesai, tekan tombol <strong>Explore Accessibility Checklist</strong> untuk lanjut memeriksa venue Anda.</li>
+          </ol>
+        </div>
+
+        <!-- Foto 3: tangkapan layar halaman Guide. -->
+        <div class="photo-slot split__photo">
+          <span class="photo-slot__label">Foto 3<br>Tangkapan layar halaman Guide</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CARA MENGISI CHECKLIST -->
+    <section class="panel" id="checklist" aria-labelledby="judul-checklist">
+      <div class="split">
+        <div class="split__text">
+          <h2 class="panel__title" id="judul-checklist">Cara Mengisi Checklist</h2>
+          <p class="panel__intro">Checklist dipakai sebagai pemeriksaan awal untuk melihat seberapa siap venue Anda. Prosesnya terdiri dari tiga tahap.</p>
+
+          <ol class="steps-list">
+            <li><strong>Observe.</strong> Amati fasilitas dan kondisi venue secara langsung.</li>
+            <li><strong>Check.</strong> Centang setiap kriteria yang sudah tersedia atau terpenuhi.</li>
+            <li><strong>Evaluate.</strong> Perhatikan kriteria yang belum tercentang, karena itulah aspek yang masih membutuhkan perbaikan.</li>
+          </ol>
+
+          <p class="panel__note">Checklist dibagi menjadi empat kelompok, yaitu Physical Accessibility, Information and Communication, Service and Participation, dan Safety and Comfort. Setiap kelompok berisi lima kriteria.</p>
+        </div>
+
+        <!-- Foto 4: tangkapan layar halaman Checklist. -->
+        <div class="photo-slot split__photo">
+          <span class="photo-slot__label">Foto 4<br>Tangkapan layar halaman Checklist</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. TIPS DAN PERTANYAAN UMUM -->
+    <section class="panel" id="tips" aria-labelledby="judul-tips">
+      <h2 class="panel__title" id="judul-tips">Tips dan Pertanyaan Umum</h2>
+      <p class="panel__intro">Beberapa kebiasaan kecil ini bisa membuat website lebih nyaman dipakai.</p>
+
+      <div class="tip-grid">
+        <article class="tip-card tip-card--1">
+          <h3 class="tip-card__title">Perbesar tampilan</h3>
+          <p class="tip-card__text">Tekan tombol Ctrl dan tombol plus secara bersamaan untuk memperbesar halaman. Pengguna Mac dapat memakai tombol Command dan plus.</p>
+        </article>
+
+        <article class="tip-card tip-card--2">
+          <h3 class="tip-card__title">Gunakan keyboard</h3>
+          <p class="tip-card__text">Tekan tombol Tab untuk berpindah antar tautan dan tombol, lalu tekan Enter untuk membukanya.</p>
+        </article>
+
+        <article class="tip-card tip-card--3">
+          <h3 class="tip-card__title">Baca bertahap</h3>
+          <p class="tip-card__text">Anda tidak perlu membaca semuanya sekaligus. Berhenti dan kembali kapan saja lewat daftar isi di bagian atas halaman ini.</p>
+        </article>
+
+        <article class="tip-card tip-card--4">
+          <h3 class="tip-card__title">Catat hasil Anda</h3>
+          <p class="tip-card__text">Setelah mengisi checklist, catat atau tangkap layar hasilnya supaya mudah dibagikan ke tim.</p>
+        </article>
+      </div>
+
+      <h3 class="faq__heading">Pertanyaan yang Sering Diajukan</h3>
+
+      <div class="faq">
+        <details class="faq__item">
+          <summary class="faq__question">Siapa yang cocok menggunakan website ini?</summary>
+          <p class="faq__answer">Siapa saja yang terlibat dalam penyelenggaraan acara MICE, mulai dari panitia dan pengelola venue sampai mahasiswa yang sedang belajar tentang event yang inklusif.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Dari mana sebaiknya saya mulai?</summary>
+          <p class="faq__answer">Mulailah dari halaman Home, lanjut ke Guide, lalu gunakan Checklist. Urutan ini membantu Anda memahami dulu sebelum menilai.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Bagaimana jika fasilitas di venue belum tersedia?</summary>
+          <p class="faq__answer">Biarkan kriterianya tanpa centang. Itu menandakan aspek yang perlu diperbaiki atau dibicarakan dengan pengelola venue.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Bagaimana cara kembali ke halaman awal?</summary>
+          <p class="faq__answer">Klik logo ACCESSIBLE MICE di kiri atas, atau pilih menu Home.</p>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Tampilan terlalu kecil, apa yang bisa saya lakukan?</summary>
+          <p class="faq__answer">Perbesar tampilan lewat pengaturan zoom di browser Anda. Caranya ada pada bagian tips di atas.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- AJAKAN MULAI -->
+    <section class="cta" aria-labelledby="judul-cta">
+      <h2 class="cta__title" id="judul-cta">Sudah Siap Mulai?</h2>
+      <p class="cta__text">Pilih halaman yang ingin Anda buka sekarang.</p>
+
+      <div class="cta__actions">
+        <!-- Tombol menuju halaman Guide. -->
+        <a href="#" class="btn btn--primary">Buka Halaman Guide</a>
+        <!-- Tombol menuju halaman Checklist. -->
+        <a href="#" class="btn btn--dark">Buka Halaman Checklist</a>
+      </div>
+
+      <a href="#isi-halaman" class="cta__top">Kembali ke atas</a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p class="footer__brand">Accessible MICE</p>
+    <p class="footer__tagline">Mewujudkan acara yang inklusif, aman, dan mudah diakses oleh semua orang.</p>
+    <p class="footer__copy">© 2026 Accessible MICE. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
