@@ -130,6 +130,6 @@ Rincian lengkap ada di [`docs/requirements.md`](docs/requirements.md).
 No.|       Nama Lengkap        |   NIM    | Deskripsi pekerjaan |
 1. | Almira Davinta Saffanah   |2505413061|Bertanggung jawab dalam penyusunan konsep dan Sitemap sebagai gambaran struktur website, pembuatan desain UI menggunakan Figma pada bagian Guide, serta proses slicing desain ke dalam kode menggunakan HTML dan CSS.
 2. | Gadis Nayla Indira Amalia |2505413055|Membantu perancangan tata letak (wireframe) dilanjutkan dengan pembuatan desain antarmuka (UI Design) pada halaman Checklist serta menerjemahkannya ke dalam kode (slicing) menggunakan HTML dan CSS.
-3. | Najwa Eliza Putri Hidayat |2505413057|
+3. | Najwa Eliza Putri Hidayat |2505413057|Bertanggung jawab dalam pembuatan Sitemap, serta pembuatan Design User Interface menggunakan Figma pada bagian Guide, serta proses slicing bagian panduan menggunakan HTML dan CSS
 4. | Neshayu Aulia Azzahra     |2505413022|Membantu perancangan tata letak (wireframe) dilanjutkan dengan pembuatan desain antarmuka (UI Design) pada halaman Checklist serta menerjemahkannya ke dalam kode (slicing) menggunakan HTML dan CSS.                 
 5. | Rihhadatul Aisy           |2505413063|Bertanggung jawab dalam penyusunan konsep Sitemap gambaran struktur dan alur navigasi website, lalu  berperan dalam proses User Interface Design bagian halaman Home dan ke proses Slicing dalam bentuk kode menggunakan HTML dan CSS                     
