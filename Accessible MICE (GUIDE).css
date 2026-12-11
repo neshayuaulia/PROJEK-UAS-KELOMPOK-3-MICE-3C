@@ -37,7 +37,7 @@ body {
 }
 
 body {
-  min-width: 1440px;
+  min-width: 1242px;
   background: var(--white);
   font-family: var(--font-inter);
   line-height: normal;
