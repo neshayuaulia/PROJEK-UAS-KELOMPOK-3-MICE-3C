@@ -322,7 +322,7 @@ a:focus-visible {
   left: 40px;
   width: 130px;
   height: 130px;
-  background-color: var(--sdg-3);
+  
 }
 
 .sdg-card--3 .sdg-card__body {
@@ -344,7 +344,7 @@ a:focus-visible {
   left: 44px;
   width: 132px;
   height: 132px;
-  background-color: var(--sdg-9);
+  
 }
 
 .sdg-card--9 .sdg-card__body {
